@@ -1,0 +1,7 @@
+'''
+ordered
+mutable
+dynamic (size is dynamic)
+heterogenous (can store different d ata types)
+
+'''

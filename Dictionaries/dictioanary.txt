@@ -1,0 +1,19 @@
+Python dictionary
+
+1- Definition and Characteristics
+  key-value pairs
+  unordered (before python 3.7)
+  mutable
+2- Creation 
+   using braces{}
+   using dict() constructor
+3- Operations
+   Adding items
+   updating items
+   Deleting items
+4- Dictionary methods
+   get(), keys(), values(), items(), pop(), popitems(), clear()
+5- Comprehensions 
+   Dictionary Comprehension
+6 - Nested Dictionaries
+7- Common use cases            

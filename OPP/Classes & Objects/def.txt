@@ -1,0 +1,12 @@
+ a class is a template for creating objects 
+
+ map - class
+ house - object
+
+ object si the actual instance of the class
+ 
+ class = blue print
+
+ object = actual car
+
+ 
