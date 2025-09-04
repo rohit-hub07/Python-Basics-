@@ -1,0 +1,4 @@
+2 primary files types 
+1- text files (.txt, .csv)
+
+2- binary files (non text data, .png, .jpg, .pdf, .mp3)

@@ -1,0 +1,8 @@
+Error/ mistakes while runnign program
+
+a - compile time error // occurs before running the program
+
+b - run time error // occurs while executing/running the program
+
+c - logical error // error in logic 
+
